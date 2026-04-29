@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+dist/
+build/
+*.spec
+.buildozer/
+*.log
+thumbs/
+backups/
+*.db
+*.zip
+*.apk
+*.exe
+config.json
